@@ -1,6 +1,5 @@
-**# Welcome to the robotics-networking wiki!**
-
-**## Basic Git Commands¶**
+# **Welcome to the robotics-networking wiki!**
+## Basic Git Commands
 
 **git init:** Initializes an empty Git repository. You cannot use Git commands unless you have a .git repository.
 
